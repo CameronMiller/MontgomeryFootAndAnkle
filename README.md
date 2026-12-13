@@ -9,8 +9,8 @@ The pages are general information about the office: services, education and cred
 There is no build step and no package install. Clone this repository and open `index.html` in a browser.
 
 ```sh
-git clone https://github.com/CameronMiller/montgomery-foot-and-ankle.git
-cd montgomery-foot-and-ankle
+git clone https://github.com/CameronMiller/MontgomeryFootAndAnkle.git
+cd MontgomeryFootAndAnkle
 ```
 
 Then open `index.html`:
